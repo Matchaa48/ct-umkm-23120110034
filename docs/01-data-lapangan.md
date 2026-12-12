@@ -139,102 +139,41 @@ Semua yang ada di bawah judul ini adalah isianmu, dan hanya bagian ini yang dipe
 
 ### 5.1 Jalur yang dipilih
 
-`<isi: A (narasumber) atau B (transaksi)>`
+B (transaksi)
 
 ### 5.2 Sumber dan izin
 
-`<isi: dari mana data didapat, kapan secara relatif (misalnya PTS−4), bagaimana caranya, izin yang diberikan>`
+Catatan sesi main di `Catatan sesi main di rental PS dekat rumah`, 20 sesi berturut-turut sejak `Senin pekan pertama pengamatan` (PTS−4). Data disalin dari `Buku catatan kasir` dengan izin lisan pemilik (`Ya (lisan)`). Nama dan nomor HP pelanggan tidak dicatat. Waktu ditulis dalam format jam:menit.
 
-### 5.3A Narasumber (hapus bagian ini kalau memakai Jalur B)
+### 5.3B Transaksi
 
-#### N1
-
-| | |
-|---|---|
-| Peran | `<isi: misalnya pemilik, karyawan, pelanggan tetap>` |
-| Hubungan dengan kasus | `<isi: jenis usahanya dan kenapa relevan dengan kasusmu>` |
-| Cara dan lama | `<isi: tatap muka / telepon / chat, berapa menit>` |
-| Izin | `<isi: ya (lisan) / ya (tertulis di chat)>` |
-
-| No | Pertanyaan | Jawaban ringkas |
-|---|---|---|
-| 1 | `<isi>` | `<isi>` |
-| 2 | `<isi>` | `<isi>` |
-| 3 | `<isi>` | `<isi>` |
-| 4 | `<isi>` | `<isi>` |
-| 5 | `<isi>` | `<isi>` |
-
-Kutipan langsung: "`<isi>`"
-
-#### N2
-
-| | |
-|---|---|
-| Peran | `<isi>` |
-| Hubungan dengan kasus | `<isi>` |
-| Cara dan lama | `<isi>` |
-| Izin | `<isi>` |
-
-| No | Pertanyaan | Jawaban ringkas |
-|---|---|---|
-| 1 | `<isi>` | `<isi>` |
-| 2 | `<isi>` | `<isi>` |
-| 3 | `<isi>` | `<isi>` |
-| 4 | `<isi>` | `<isi>` |
-| 5 | `<isi>` | `<isi>` |
-
-Kutipan langsung: "`<isi>`"
-
-#### N3
-
-| | |
-|---|---|
-| Peran | `<isi>` |
-| Hubungan dengan kasus | `<isi>` |
-| Cara dan lama | `<isi>` |
-| Izin | `<isi>` |
-
-| No | Pertanyaan | Jawaban ringkas |
-|---|---|---|
-| 1 | `<isi>` | `<isi>` |
-| 2 | `<isi>` | `<isi>` |
-| 3 | `<isi>` | `<isi>` |
-| 4 | `<isi>` | `<isi>` |
-| 5 | `<isi>` | `<isi>` |
-
-Kutipan langsung: "`<isi>`"
-
-### 5.3B Transaksi (hapus bagian ini kalau memakai Jalur A)
-
-Ganti judul kolom sesuai kasusmu. Minimal 5 kolom; tambah kolom kalau perlu.
-
-| Kode | `<kolom 1>` | `<kolom 2>` | `<kolom 3>` | `<kolom 4>` | `<kolom 5>` |
-|---|---|---|---|---|---|
-| T01 | | | | | |
-| T02 | | | | | |
-| T03 | | | | | |
-| T04 | | | | | |
-| T05 | | | | | |
-| T06 | | | | | |
-| T07 | | | | | |
-| T08 | | | | | |
-| T09 | | | | | |
-| T10 | | | | | |
-| T11 | | | | | |
-| T12 | | | | | |
-| T13 | | | | | |
-| T14 | | | | | |
-| T15 | | | | | |
-| T16 | | | | | |
-| T17 | | | | | |
-| T18 | | | | | |
-| T19 | | | | | |
-| T20 | | | | | |
+| Kode | Unit | Jam mulai | Jam selesai | Lama main (menit) | Paket | Bayar (Rp) | Catatan |
+|---|---|---|---|---|---|---|---|
+| T01 | `PS-01` | `13:00` | `14:00` | `60` | `Per jam` | `6.000` | |
+| T02 | `PS-02` | `13:20` | `14:50` | `90` | `Per jam` | `9.000` | |
+| T03 | `PS-03` | `14:05` | `15:05` | `60` | `Per jam` | `6.000` | `tarif sore tidak dipakai,ditagih tarif biasa` |
+| T04 | `PS-04` | `15:30` | `17:30` | `120` | `Per jam` | `12.000` | `tarif sore tidak dipakai,ditagih tarif biasa` |
+| T05 | `PS-01` | `16:00` | `19:00` | `180` | `Paket 3jam` | `15.000` | |
+| T06 | `PS-02` | `17:10` | `18:10` | `60` | `Per jam` | `6.000` | |
+| T07 | `PS-03` | `18:00` | `19:40` | `100` | `Per jam` | `10.000` | |
+| T08 | `PS-04` | `18:30` | `20:00` | `90` | `Per jam` | `9.000` | |
+| T09 | `PS-01` | `19:00` | `20:38` | `98` | `Per jam` | `10.500` | |
+| T10 | `PS-02` | `sekitar 19:15` | `21:00` | `sekitar 105` | `Per jam` | `10.500` | `jam mulai tidak dicatat,kasir mengira-ngira` |
+| T11 | `PS-03` | `19:40` | `22:10` | `150` | `Per jam` | `15.000` | |
+| T12 | `PS-04` | `20:00` | `23:20` | `200` | `Paket 3jam` | `15.000` | `lewat 20 menit,kelebihan tidak ditagih` |
+| T13 | `PS-01` | `20:50` | `21:35` | `45` | `Per jam` | `4.500` | |
+| T14 | `PS-02` | `21:10` | `22:10` | `60` | `Per jam` | `6.000` | |
+| T15 | `PS-03` | `21:50` | `23:20` | `90` | `Per jam` | `9.000` | |
+| T16 | `PS-04` | `22:15` | `04:45` | `390` | `Paket malam` | `30.000` | |
+| T17 | `PS-01` | `22:30` | `01:10` | `160` | `Per jam` | `16.000` | `tidak ada tarif malam,ditagih per jam biasa` |
+| T18 | `PS-02` | `23:30` | `01:00` | `90` | `Per jam` | `9.000` | |
+| T19 | `PS-03` | `23:40` | `05:40` | `360` | `Paket malam` | `30.000` | |
+| T20 | `PS-04` | `01:20` | `02:20` | `60` | `Per jam` | `6.000` | `pelanggan bertanya kenapa tidak ada paket malam` |
 
 ### 5.4 Temuan awal
 
 | Kode | Temuan | Bukti |
 |---|---|---|
-| TA1 | `<isi>` | `<isi: kode N atau T>` |
-| TA2 | `<isi>` | `<isi>` |
-| TA3 | `<isi>` | `<isi>` |
+| TA1 | `Ada sesi yang jam mulainya tidak tercatat dan hanya diperkirakan kasir` | `T10` |
+| TA2 | `Ada sesi yang jumlah bayarnya tidak mengikuti tarif yang berlaku: tarif sore tidak dipakai di sesi yang mulai pukul 14:00 sampai 17-00,dan kelebihan waktu paket tidak ditagih` | `T03,T04,T12` |
+| TA3 | `Sesi malam ditagih dengan dua cara berbeda: ada yang memakai paket malam dan ada yang ditagih per jam biasa` | `T16,T19(paket malam);T17,T18,T20(per jam)` |

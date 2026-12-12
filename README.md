@@ -36,7 +36,7 @@ Jalur yang saya pilih: `transaksi`
 
 | Kode | sumber catatan (misalnya buku nota pemilik) | Hubungan dengan kasus | Rencana (cara, minggu) | Realisasi |
 |---|---|---|---|---|
-| T01-T20 | `Catatan sesi main dari buku catatan kasir rental PS` | `Rental PS yang billingnya masih manual pakai jam dinding` | `Salin 20 sesi berturut-turut dari buku catatan kasir dengan izin lisan pemilik,datang langsung ke rental,PTS-4` | `<isi: belum / selesai, lihat docs/01>` |
+| T01-T20 | `Catatan sesi main dari buku catatan kasir rental PS` | `Rental PS yang billingnya masih manual pakai jam dinding` | `Salin 20 sesi berturut-turut dari buku catatan kasir dengan izin lisan pemilik,datang langsung ke rental,PTS-4` | `selesai, lihat docs/01` |
 
 
 Kalau memilih jalur transaksi, isi satu baris saja: kode `T`, sumber catatan (misalnya buku nota pemilik), rencana pengambilan, realisasi.
