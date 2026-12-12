@@ -96,35 +96,35 @@ Semua yang ada di bawah judul ini adalah isianmu, dan hanya bagian ini yang dipe
 
 | Kode | Fitur Wajib (sama dengan README bagian 5) |
 |---|---|
-| FW1 | `<isi>` |
-| FW2 | `<isi>` |
-| FW3 | `<isi>` |
+| FW1 | Timer per unit |
+| FW2 | Hitung tarif otomatis |
+| FW3 | Pilihan paket |
 
 ### 5.2 Pohon masalah
 
-Ganti label di bawah ini. Tambah node sesuai kebutuhan; jumlah di kerangka ini adalah batas minimum.
-
 ```mermaid
 flowchart TD
-    R["isi: masalah utama dengan kalimatmu"]
-    R --> A["1. isi"]
-    R --> B["2. isi"]
-    R --> C["3. isi"]
-    A --> A1["1.1 isi"]
-    A --> A2["1.2 isi"]
-    A1 --> A11["1.1.1 isi"]
-    B --> B1["2.1 isi"]
-    B --> B2["2.2 isi"]
-    B1 --> B11["2.1.1 isi"]
-    C --> C1["3.1 isi"]
-    C --> C2["3.2 isi"]
-    C1 --> C11["3.1.1 isi"]
+    R["Kasir dan pemilik rental PlayStation salah menagih atau lupa jam mulai saat pelanggan selesai main dan membayar, karena lama main dihitung manual dari jam dinding"]
+    R --> A["1. Pembukaan sesi"]
+    R --> B["2. Pemantauan waktu main"]
+    R --> C["3. Penutupan sesi dan pembayaran"]
+    A --> A1["1.1 Pastikan unit yang dipilih sedang kosong"]
+    A --> A2["1.2 Catat jam mulai dan paket yang dipilih"]
+    A2 --> A21["1.2.1 Tampilkan pilihan paket dan simpan pilihan kasir (FW3)"]
+    B --> B1["2.1 Ketahui lama main tiap unit saat ini"]
+    B --> B2["2.2 Beri tanda saat waktu paket hampir habis"]
+    B1 --> B11["2.1.1 Jalankan timer terpisah untuk setiap unit sejak jam mulai (FW1)"]
+    C --> C1["3.1 Tentukan lama main sebenarnya"]
+    C --> C2["3.2 Hitung dan sampaikan total bayar"]
+    C2 --> C21["3.2.1 Hitung tarif dari lama main dan paket (FW2)"]
+    classDef fw fill:#e6f4ea,stroke:#1e7d32,color:#000
+    class A21,B11,C21 fw
 ```
 
 ### 5.3 Bukti setiap cabang tingkat 1
 
 | Cabang tingkat 1 | Bukti dari `01` |
 |---|---|
-| 1. `<isi>` | `<isi: kode N atau T, dan kejadiannya>` |
-| 2. `<isi>` | `<isi>` |
-| 3. `<isi>` | `<isi>` |
+| 1. Pembukaan sesi | `T10: jam mulai tidak dicatat dan hanya diperkirakan kasir (sekitar 19:15). T20: pelanggan bertanya kenapa tidak ada paket malam,jadi pilihan paket tidak tersedia saat sesi dibuka` |
+| 2. Pemantauan waktu main | `T12: paket 3 jam main sampai 200 menit,lewat 20 menit tanpa ada yang menandai,sehingga kelebihannya tidak ditagih` |
+| 3. Penutupan sesi dan pembayaran | `T03 dan T04: sesi yang mulai di jam tarif sore (14:00 sampai 17:00) ditagih tarif biasa,jadi bayarnya tidak cocok dengan aturan tarif` |

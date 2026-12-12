@@ -13,7 +13,7 @@ Repo ini harus **Public** dengan nama `ct-umkm-<NIM>`, supaya dosen bisa membuka
 |---|---|
 | NIM | `23120110034` |
 | Nama panggilan (opsional) | `Ariel` |
-| Repo | `https://github.com/Matchaa48/ct-umkm-2312010034` |
+| Repo | `https://github.com/Matchaa48/ct-umkm-23120110034` |
 
 ## 2. Kasus
 
