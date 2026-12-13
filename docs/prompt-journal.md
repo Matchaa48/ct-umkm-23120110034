@@ -146,30 +146,106 @@ Semua yang ada di bawah judul ini adalah isianmu, dan hanya bagian ini yang dipe
 
 | Fase | Jumlah entri | Kesalahan AI dikoreksi (kode entri) | Pilar CT yang tercakup |
 |---|---|---|---|
-| PTS | `<isi>` | `<isi: misalnya J02, J03, J05>` | `<isi: anjuran 3 pilar atau lebih>` |
+| PTS | 5 | J02,J03,J04 | Decomposition,Pattern Recognition,Algorithm Design,Evaluation |
 | PAS | `<isi>` | `<isi>` | `<isi>` |
 
 ### Fase PTS
 
 Salin blok di bawah ini untuk setiap entri. Nomori berurutan (J01, J02, dan seterusnya) dan lanjutkan nomornya di fase PAS.
 
-#### J01 · `<isi: judul singkat>`
+#### J01 · `Pohon masalah dari temuan awal`
 
-**Tanggal:** `<isi>`, minggu `<isi: misalnya PTS−4>`
+**Tanggal:** `Tanggal sesi kerja`, minggu `PTS−3`
 
-**Tujuan:** `<isi: apa yang ingin kamu dapatkan dan untuk file mana>`
+**Tujuan:** `Mendapatkan pohon masalah untuk 02-decomposition.md dari temuan awal TA1 sampai TA3`
 
 **Prompt:**
 
-> (tool AI: `<isi>`) `<isi: salin persis>`
+> (tool AI: `Claude AI`) `Kasus rental PlayStation, masalahnya billing per jam masih manual. Temuan awalku: jam mulai tidak dicatat (T10), kelebihan paket tidak ditagih (T12), tarif sore tidak dipakai (T03, T04). Buatkan pohon masalah Mermaid dengan 3 cabang tingkat 1`
 
-**Ringkasan jawaban AI:** `<isi: maksimal 5 kalimat>`
+**Ringkasan jawaban AI:** `AI membuat akar masalah dan tiga cabang: pembukaan sesi, pemantauan waktu main, dan penutupan sesi serta pembayaran. Tiap cabang punya dua anak dan satu jalur sampai tingkat 3`
 
-**Penilaian saya:** `<isi: benar / salah / kurang>`
+**Penilaian saya:** `Benar`
 
-**Koreksi & alasan:** `<isi: jawaban yang benar, bukti pemeriksaan, dan file atau commit tempat koreksi dipakai>`
+**Koreksi & alasan:** `Tidak ada yang dikoreksi. Saya memeriksa setiap cabang punya bukti di 01: cabang 1 dengan T10, cabang 2 dengan T12, cabang 3 dengan T03 dan T04. Diagramnya tampil di pratinjau VS Code. Dipakai di 02-decomposition.md.`
 
-**Pilar CT:** `<isi: Decomposition / Pattern Recognition / Abstraction / Algorithm Design / Evaluation>`
+**Pilar CT:** `Decomposition`
+
+
+#### J02 · `Menghitung pola P2 dari tabel transaksi`
+
+**Tanggal:** `Tanggal sesi kerja`, minggu `PTS−2`
+
+**Tujuan:** `Menghitung berapa sesi per jam yang lama mainnya bukan kelipatan 60 menit, untuk pola P2 di 03.`
+
+**Prompt:**
+
+> (tool AI: `Claude AI`) `Berikut 20 transaksi rental PlayStation: [tabel T01 sampai T20 ditempel, dipotong]. Hitung berapa sesi paket "Per jam" yang lama mainnya bukan kelipatan 60 menit, dan sebutkan kode-kodenya`
+
+**Ringkasan jawaban AI:** `AI menjawab 11 dari 16 sesi, dengan daftar T02, T07, T08, T09, T10, T11, T13, T15, T17, T18, dan T20`
+
+**Penilaian saya:** `Salah`
+
+**Koreksi & alasan:** `T20 lama mainnya tepat 60 menit, jadi tidak boleh masuk. Jawaban yang benar 10 dari 16. Saya mencentang tabel 01: sesi per jam ada 16 (20 dikurangi 4 sesi paket), yang kelipatan 60 ada 6 (T01, T03, T04, T06, T14, T20), 6 + 10 = 16. Dicek juga dengan =COUNTIFS(F2:F21;"Per jam";I2:I21;">0") di spreadsheet, hasilnya 10. Dipakai di 03-pattern-abstraction.md bagian 5.1, pola P2`
+
+**Pilar CT:** `Pattern Recognition`
+
+
+#### J03 · `Total bayar T04 dengan happy hour`
+
+**Tanggal:** `Tanggal sesi kerja`, minggu `PTS-1`
+
+**Tujuan:** `Mendapatkan hasil hitungan total bayar T04 menurut aturan blok 15 menit dan happy hour, untuk uji tangan di 04`
+
+**Prompt:**
+
+> (tool AI: `Claude AI`) `Tarif Per jam Rp 6.000, dihitung per blok 15 menit dibulatkan ke atas. Happy hour 14:00 sampai 17:00 tarifnya Rp 4.000 per jam. Berapa total bayar sesi 15:30 sampai 17:30? Tunjukkan perhitungan per blok`
+
+**Ringkasan jawaban AI:** `AI menghitung 8 blok dan menganggap semuanya dalam happy hour, jadi 8 × 1.000 = Rp 8.000`
+
+**Penilaian saya:** `Salah`
+
+**Koreksi & alasan:** `Blok 17:00 dan 17:15 sudah di luar jendela happy hour (batas akhir tidak termasuk). Yang benar 6 blok × 1.000 + 2 blok × 1.500 = Rp 9.000. Saya menelusuri blok satu per satu di tabel uji tangan, lalu mengeceknya di aplikasi dengan Mode uji (15:30 ke 17:30), hasilnya Rp 9.000. Dipakai di uji tangan 04-algorithm.md`
+
+**Pilar CT:** `Algorithm Design`
+
+
+#### J04 · `Fungsi pembulatan blok`
+
+**Tanggal:** `Tanggal sesi kerja`, minggu `PTS-1`
+
+**Tujuan:** `Mendapatkan fungsi JavaScript untuk jumlah blok 15 menit di FW2`
+
+**Prompt:**
+
+> (tool AI: `Claude AI`) `Buatkan fungsi JavaScript jumlahBlok(lama) yang membulatkan ke atas per 15 menit, minimal 1 blok`
+
+**Ringkasan jawaban AI:** `AI memberi Math.floor(lama / 15) dan menyebut itu membulatkan per blok`
+
+**Penilaian saya:** `Salah`
+
+**Koreksi & alasan:** `Math.floor membulatkan ke bawah, bukan ke atas, dan tidak menjamin minimal 1 blok. Saya menjalankan node uji-blok.js: 16 menit menghasilkan 1 blok (harusnya 2) dan 0 menit menghasilkan 0 blok (harusnya 1). Koreksinya Math.max(1, Math.ceil(lama / 15)). Dipakai di js/tarif.js dan menjadi kasus uji K5 dan K6`
+
+**Pilar CT:** `Evaluation`
+
+
+#### J05 · `Menghitung pola sesi malam`
+
+**Tanggal:** `Tanggal sesi kerja`, minggu `PTS-2`
+
+**Tujuan:** `Menghitung sesi yang mulai antara 22:00 dan 04:00 untuk pola P3 di 03`
+
+**Prompt:**
+
+> (tool AI: `Claude AI`) `Dari 20 transaksi ini [tabel T01 sampai T20 ditempel, dipotong], berapa sesi yang jam mulainya antara 22:00 dan 04:00? Sebutkan kodenya dan berapa yang memakai paket malam`
+
+**Ringkasan jawaban AI:** `AI menjawab 5 dari 20 sesi (T16, T17, T18, T19, T20), dan 2 di antaranya memakai paket malam (T16 dan T19)`
+
+**Penilaian saya:** `Benar`
+
+**Koreksi & alasan:** `Tidak ada yang dikoreksi. Saya mencentang sendiri: T15 yang mulai 21:50 benar tidak ikut, dan jam mulai T20 (01:20) benar masuk. Cocok dengan hitungan manual saya. Dipakai di 03-pattern-abstraction.md, pola P3`
+
+**Pilar CT:** `Pattern Recognition`
 
 ### Fase PAS
 
